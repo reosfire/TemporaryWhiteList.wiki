@@ -4,21 +4,21 @@ Currently supported types:
 
 ***
 
-minecraft [**\<default time\>** **\<default permanent\>**] <br/>
+minecraft [**\<default time\>** **\<default permanent\>**] <br/> <br/>
 Imports players from default minecraft whitelist with specified **default time** and **default permanence**
 
 ***
 
-easy-whitelist [**\<default time\>** **\<default permanent\>**] <br/>
+easy-whitelist [**\<default time\>** **\<default permanent\>**] <br/> <br/>
 Imports players from EasyWhiteList plugin with specified **default time** and **default permanence** <br/>
 EasyWhiteList must be installed on server!
 
 ***
 
-self-yaml <br/>
+self-yaml <br/> <br/>
 Imports players from yaml data storage of this plugin
 
 ***
 
-self-sql <br/>
+self-sql <br/> <br/>
 Imports players from sql data storage of this plugin
