@@ -4,7 +4,7 @@ Currently supported types:
 
 ***
 
-minecraft **\<default time\>** **\<default permanent\>** <br\>
+minecraft **\<default time\>** **\<default permanent\>** <br/>
 Imports players from default minecraft whitelist with specified **default time** and **default permanence**
 
 ***
