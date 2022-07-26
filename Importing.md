@@ -9,7 +9,7 @@ Imports players from default minecraft whitelist with specified **default time**
 
 ***
 
-easy-whitelist [<default time> <default permanent>] <br/>
+easy-whitelist [**\<default time\>** **\<default permanent\>**] <br/>
 Imports players from EasyWhiteList plugin with specified **default time** and **default permanence** <br/>
 EasyWhiteList must be installed on server!
 
